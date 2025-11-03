@@ -1,0 +1,22 @@
+/* src/styles/CompetitionSelector.css */
+.category-selector-container {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.category-selector-container h2 {
+    margin-bottom: 10px;
+}
+
+.category-selector-container select {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+    font-weight: bold;
+}

@@ -1,0 +1,73 @@
+/* src/styles/components/buttons.css */
+
+@layer components {
+    .btn {
+        display: inline-grid;
+        place-items: center;
+        padding: 0.65rem 1.1rem;
+        border-radius: var(--radius);
+        font-weight: 700;
+        border: 0;
+        cursor: pointer;
+        transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    /* bottone principale */
+    .btn--primary {
+        background: var(--clr-primary);
+        color: #fff;
+        box-shadow: var(--shadow-1);
+    }
+
+    .btn--primary:hover {
+        background: var(--clr-primary-600);
+        transform: translateY(-1px);
+    }
+
+    /* bottone con bordo trasparente */
+    .btn--ghost {
+        background: transparent;
+        color: #fff;
+        border: 1.5px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .btn--ghost:hover {
+        border-color: #fff;
+    }
+
+    /* variante disabilitata */
+    .btn:disabled,
+    .btn[disabled] {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+}
+
+.button {
+    align-items: center;
+    background: #ff0028;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-size: .875rem;
+    font-weight: 600;
+    height: 48px;
+    justify-content: center;
+    line-height: 1.4285714286;
+    padding: 0 14px;
+    text-decoration: underline !important;
+    text-decoration-color: currentcolor;
+    text-decoration-color: transparent !important;
+    text-transform: capitalize;
+    text-underline-offset: 4px;
+    transition: all .5s ease;
+}
+
+.button__label {
+    font-size: 14px;
+    font-size: .875rem;
+    line-height: 1.2857142857;
+}

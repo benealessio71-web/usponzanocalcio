@@ -1,0 +1,344 @@
+/* Overlay con fade-in */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    animation: fadeIn 0.3s ease forwards;
+    overflow-y: auto;
+    /* scroll se contenuto troppo alto */
+    padding: 20px;
+    /* margine dai bordi schermo */
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Contenitore modale */
+.modal-content {
+    background: white;
+    width: 90%;
+    max-width: 480px;
+    max-height: 90vh;
+    /* non supera il 90% altezza schermo */
+    overflow-y: auto;
+    /* scroll interno se necessario */
+    padding: 1.5rem;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transform: scale(0.95);
+    opacity: 0;
+    animation: scaleIn 0.3s ease forwards;
+    box-sizing: border-box;
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0.95);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Pulsante chiusura */
+.close-button {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Tabs */
+.modal-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.modal-tabs button {
+    background: none;
+    border: none;
+    font-weight: bold;
+    font-size: 1rem;
+    margin: 0 10px;
+    padding-bottom: 5px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.modal-tabs button.active {
+    border-color: #4caf50;
+}
+
+/* Titoli */
+h2 {
+    /*text-align: center;*/
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+/* Messaggi di errore */
+.error-message {
+    background-color: #ffcdd2;
+    color: #c62828;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Campi form */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #4caf50;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+/* Pulsanti */
+.login-button,
+.back-button {
+    width: 100%;
+    padding: 10px 16px;
+    background-color: #4caf50;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.login-button:hover,
+.back-button:hover {
+    background-color: #43a047;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Password wrapper + toggle icone */
+.password-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.password-wrapper input {
+    flex: 1;
+}
+
+.toggle-password {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+/* Select multipli per data di nascita */
+.date-selectors {
+    display: flex;
+    gap: 5px;
+}
+
+.date-selectors select {
+    flex: 1;
+}
+
+/* Slide animazione multi-step */
+.register-slide {
+    overflow: hidden;
+    position: relative;
+}
+
+.register-slide .step-content {
+    display: flex;
+    width: 200%;
+    transition: transform 0.4s ease-in-out;
+}
+
+.register-slide .slide-panel {
+    flex: 0 0 50%;
+    /* ogni pannello prende metà della width totale */
+    padding: 0 1rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    /* allinea verticalmente i form */
+}
+
+.register-slide.step-1 .step-content {
+    transform: translateX(0%);
+}
+
+.register-slide.step-2 .step-content {
+    transform: translateX(-50%);
+}
+
+.slide-panel {
+    width: 100%;
+    padding-right: 1rem;
+    box-sizing: border-box;
+}
+
+/* --- Shake animazione campi obbligatori --- */
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(-5px);
+    }
+
+    40% {
+        transform: translateX(5px);
+    }
+
+    60% {
+        transform: translateX(-5px);
+    }
+
+    80% {
+        transform: translateX(5px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.shake {
+    animation: shake 0.4s;
+    border-color: #c62828 !important;
+    box-shadow: 0 0 5px rgba(198, 40, 40, 0.5);
+}
+
+/* Stile coerente con il pulsante Login */
+.logout-button {
+    background-color: #4caf50;
+    /* stesso colore del login */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover + effetto leggero */
+.logout-button:hover {
+    background-color: #45a049;
+    /* leggermente più scuro */
+    transform: scale(1.05);
+}
+
+/* Se vuoi, aggiungi anche un'ombra leggera */
+.logout-button {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.site-banner__welcome {
+    color: white;
+}
+
+.user-dropdown {
+    position: relative;
+    display: inline-block;
+    z-index: 9999;
+}
+
+.user-button {
+    background-color: #4caf50;
+    /* stesso colore login */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.user-button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.dropdown-menu {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 6px;
+    min-width: 120px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    /* deve essere sopra la navbar */
+}
+
+.dropdown-menu .logout-button {
+    width: 100%;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.dropdown-menu .logout-button:hover {
+    background-color: #45a049;
+}

@@ -1,0 +1,115 @@
+/* Contenitore principale */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+    background: linear-gradient(135deg, #fbd902, #fbb034);
+    font-family: 'Arial', sans-serif;
+}
+
+/* Contenitore del logo */
+.logo-container {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+}
+
+.logo {
+    width: 500px;
+    /* Dimensione del logo */
+    height: auto;
+}
+
+/* Card del login */
+.login-card {
+    background-color: #d5d5d5;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    z-index: 1;
+    position: relative;
+}
+
+/* Titolo */
+.login-card h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    color: #333;
+}
+
+/* Gruppo form */
+.login-card label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Bottone di login */
+.login-card button {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #2ab020;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-card button:hover {
+    background-color: #e5a927;
+}
+
+/* Pulsante "Back to Home" */
+.back-home-button {
+    margin-top: 1rem;
+    background-color: transparent;
+    color: #fbb034;
+    border: 2px solid #fbb034;
+    padding: 0.8rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.back-home-button:hover {
+    background-color: #fbb034;
+    color: white;
+}
+
+/* Messaggio di errore */
+.error-message {
+    color: #d8000c;
+    background-color: #ffdddd;
+    padding: 0.5rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+/* Media Query per la responsività */
+@media (max-width: 768px) {
+    .logo-container {
+        top: 5%;
+        left: 5%;
+        transform: translateY(0);
+    }
+
+    .login-card {
+        padding: 1.5rem;
+        width: 90%;
+    }
+}

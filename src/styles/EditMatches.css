@@ -1,0 +1,136 @@
+/* Contenitore principale */
+.edit-matches-container {
+    display: flex;
+        flex-direction: column;
+        /* Disposizione verticale */
+        align-items: center;
+        height: 100vh;
+        /* Altezza dell'intera viewport */
+        overflow-y: auto;
+        /* Aggiungi la barra di scorrimento verticale */
+        position: relative;
+        background-color: #f9f9f9;
+        color: #20b149;
+        font-size: 1rem;
+        padding: 20px;
+        /* Aggiungi padding per dare spazio interno */
+}
+.logo {
+    width: 150px;
+    /* Dimensione del logo */
+    height: auto;
+    margin: 20px 0;
+    /* Spaziatura tra i loghi e il contenuto */
+}
+
+/* Titolo */
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Risultato selezione */
+.result {
+    font-size: 18px;
+    margin-top: 20px;
+    color: #007bff;
+    opacity: 0;
+}
+
+/* Componente SeasonSelector */
+.season-selector-container {
+    margin-top: 20px;
+}
+
+.season-selector-container h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.season-selector-container select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #f9f9f9;
+}
+
+.season-selector-container select:focus {
+    border-color: #007bff;
+    background: #fff;
+}
+
+.season-selector-container .error {
+    color: red;
+    font-size: 14px;
+}
+/* Contenitore principale */
+.competition-selector-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.competition-selector-container h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.competition-selector-container select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #f9f9f9;
+}
+
+.competition-selector-container select:focus {
+    border-color: #007bff;
+    background: #fff;
+}
+
+.competition-selector-container .error {
+    color: red;
+    font-size: 14px;
+}
+
+/* Pulsanti */
+button {
+    margin: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* Pulsante principale */
+button:not(:last-of-type) {
+    background-color: #FFD700;
+    /* Giallo */
+    color: #333333;
+    /* Testo scuro */
+}
+
+button:not(:last-of-type):hover {
+    background-color: #e5c200;
+    /* Giallo più scuro */
+}
+
+/* Pulsante per tornare alla dashboard */
+button:last-of-type {
+    background-color: #008000;
+    /* Verde */
+    color: white;
+}
+
+button:last-of-type:hover {
+    background-color: #006400;
+    /* Verde più scuro */
+}

@@ -1,0 +1,69 @@
+@layer components {
+
+    /* Contesto: header links solo nelle pagine Discover/Watch */
+    .discover-page .header__links .link,
+    .watch-section .header__links .link {
+        height: 80px;
+        /* layout specifico del tuo header */
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .discover-page .header__links-li,
+    .watch-section .header__links-li {
+        padding-right: 22px;
+        /* gutter tra le voci */
+    }
+
+    /* sposta verticalmente il testo all’interno del link */
+    .discover-page .header__links-li span,
+    .watch-section .header__links-li span {
+        display: flex;
+        transform: translateY(25px);
+    }
+
+    /* stato attivo: il pseudo-elemento può diventare una “underline” o un marker */
+    .discover-page .header__links .link--active,
+    .watch-section .header__links .link--active {
+        position: relative;
+    }
+
+    .discover-page .header__links .link--active::after,
+    .watch-section .header__links .link--active::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 3px;
+        background: var(--clr-secondary);
+        /* giallo brand come marker */
+        border-radius: 2px;
+    }
+
+    /* rimuove una possibile riga di separazione ereditata */
+    .discover-page .header__links-li:last-of-type .link,
+    .watch-section .header__links-li:last-of-type .link {
+        border-bottom: none;
+    }
+
+    /* tipografia dei link nel header di queste sezioni */
+    .discover-page .header__links span,
+    .watch-section .header__links span {
+        color: var(--clr-fg);
+        /* #fff dal token */
+        font-family: var(--ff-sans, Poppins, sans-serif);
+        font-size: 1.125rem;
+        /* 18px */
+        font-weight: 700;
+        line-height: 1;
+        text-transform: uppercase;
+    }
+
+    /* se avevi un ::after sul container, lo nascondi qui */
+    .discover-page .header__links::after,
+    .watch-section .header__links::after {
+        display: none;
+        content: "";
+    }
+}

@@ -1,0 +1,147 @@
+/* Contenitore principale */
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    position: relative;
+    background: url('../immagini/logo_squadre/prima_squadra/UPC_Logo.png') no-repeat center center;
+    /* Percorso al logo */
+    background-size: 20%;
+    /* Regola la dimensione del logo */
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+}
+
+/* Sovrapposizione per il nome della squadra */
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.5);
+    /* Oscura leggermente lo sfondo */
+    z-index: 0;
+}
+
+.team-name {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: #fbd902;
+    /* Colore del nome della squadra */
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* Card del login */
+.login-card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    z-index: 1;
+    position: relative;
+}
+
+/* Titolo */
+.login-card h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    color: #333;
+}
+
+/* Gruppo form */
+.form-group {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+/* Label */
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Input */
+.form-group input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: #fbb034;
+    outline: none;
+    box-shadow: 0 0 4px rgba(251, 176, 52, 0.4);
+}
+
+/* Bottone di login */
+.login-button {
+    background-color: #fbb034;
+    color: #fff;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.login-button:hover {
+    background-color: #e5a927;
+}
+
+.login-button:disabled {
+    background-color: #ddd;
+    cursor: not-allowed;
+}
+
+/* Messaggio di errore */
+.error-message {
+    background-color: #ffdddd;
+    color: #d8000c;
+    padding: 0.8rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* Media Query per la responsività */
+@media (max-width: 768px) {
+    .login-card {
+        padding: 1.5rem;
+        width: 90%;
+    }
+
+    .login-card h2 {
+        font-size: 1.5rem;
+    }
+
+    .form-group input {
+        font-size: 0.9rem;
+    }
+
+    .login-button {
+        font-size: 0.9rem;
+    }
+
+    .team-name {
+        font-size: 2rem;
+    }
+}

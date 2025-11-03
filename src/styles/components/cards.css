@@ -1,0 +1,27 @@
+.card {
+    background: var(--clr-bg-2);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-1);
+    overflow: hidden;
+}
+
+.upcoming-match-card {
+    background: var(--clr-bg-2);
+    border-radius: var(--radius);
+    padding: var(--sp-3);
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.upcoming-match-card--placeholder {
+    min-height: 300px;
+}
+
+/* stabilizza placeholder */
+.upcoming-match-card__crest {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    display: block;
+}

@@ -1,0 +1,1162 @@
+.league-tables {
+  background-color: #04a20f;
+  color: #ffffff;
+  padding: 32px 0
+}
+
+@media(min-width:1176px) {
+  .league-tables {
+    padding-top: 47px
+  }
+}
+
+.league-tables__filters {
+  margin: 0 16px 47px
+}
+
+@media(min-width:1176px) {
+  .league-tables__filters {
+    grid-gap: calc(3.93701vw - 6.45669px);
+    display: flex;
+    margin-bottom: 0;
+    margin-left: auto;
+    max-width: 430px
+  }
+}
+
+.league-tables__filters .dropdown {
+  background-color: #04a20f;
+  margin-left: auto;
+  width: 100%
+}
+
+@media(min-width:1176px) {
+  .league-tables__filters .dropdown {
+    margin-left: 0
+  }
+}
+
+.league-tables__filters .dropdown div[role=menu] {
+  background-color: #000
+}
+
+.league-tables__filters .dropdown__button {
+  border-bottom: 1px solid hsla(0, 0%, 100%, 0.4);
+  color: #ffffff;
+  font-size: 16px;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 13px 0
+}
+
+.league-tables__filters .dropdown__button svg {
+  color: #fff;
+  right: -10px;
+  width: 20px
+}
+
+.league-tables .fixture-list__no-fixtures {
+  margin: 0 auto;
+  padding-top: 24px
+}
+
+.league-tables__tables {
+  animation: fadeIn .5s ease-in
+}
+
+.league-tables__tables .no-results {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  width: 100%
+}
+
+.league-tables__tables .no-results h2 {
+  color: #ff0028;
+  font-family: Poppins;
+  font-size: 24px;
+  font-size: 1.5rem;
+  line-height: 1;
+  text-align: center
+}
+
+.league-tables__tables .no-results p {
+  font-size: 12px;
+  font-size: .75rem;
+  line-height: 1;
+  text-align: center
+}
+
+.league-tables__loading {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 200px
+}
+
+@media(min-width:1176px) {
+  .league-tables__loading {
+    min-height: 400px
+  }
+}
+
+.league-tables--match-center {
+  background-color: initial
+}
+
+.league-tables--match-center .league-tables__title h3 {
+  color: #c80028;
+  font-family: Poppins, sans-serif;
+  font-size: 24px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.3333333333
+}
+
+.rich-text-editor__body contentful-rich-text,
+.rich-text-editor__body div[data-habitat=C1] {
+  display: contents
+}
+
+.rich-text-editor__body contentful-rich-text .script-embed,
+.rich-text-editor__body contentful-rich-text .social-content,
+.rich-text-editor__body contentful-rich-text .video-object,
+.rich-text-editor__body contentful-rich-text blockquote,
+.rich-text-editor__body contentful-rich-text h1,
+.rich-text-editor__body contentful-rich-text h2,
+.rich-text-editor__body contentful-rich-text h3,
+.rich-text-editor__body contentful-rich-text h4,
+.rich-text-editor__body contentful-rich-text h5,
+.rich-text-editor__body contentful-rich-text h6,
+.rich-text-editor__body contentful-rich-text hr,
+.rich-text-editor__body contentful-rich-text img,
+.rich-text-editor__body contentful-rich-text ol,
+.rich-text-editor__body contentful-rich-text p,
+.rich-text-editor__body contentful-rich-text table,
+.rich-text-editor__body contentful-rich-text ul {
+  grid-column: 2/-2
+}
+
+@media(min-width:1176px) {
+
+  .rich-text-editor__body contentful-rich-text .script-embed,
+  .rich-text-editor__body contentful-rich-text .social-content,
+  .rich-text-editor__body contentful-rich-text .video-object,
+  .rich-text-editor__body contentful-rich-text blockquote,
+  .rich-text-editor__body contentful-rich-text h1,
+  .rich-text-editor__body contentful-rich-text h2,
+  .rich-text-editor__body contentful-rich-text h3,
+  .rich-text-editor__body contentful-rich-text h4,
+  .rich-text-editor__body contentful-rich-text h5,
+  .rich-text-editor__body contentful-rich-text h6,
+  .rich-text-editor__body contentful-rich-text hr,
+  .rich-text-editor__body contentful-rich-text img,
+  .rich-text-editor__body contentful-rich-text ol,
+  .rich-text-editor__body contentful-rich-text p,
+  .rich-text-editor__body contentful-rich-text table,
+  .rich-text-editor__body contentful-rich-text ul {
+    grid-column: 6/-6
+  }
+}
+
+.rich-text-editor__body contentful-rich-text>h2 {
+  font-size: 32px;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.25
+}
+
+.rich-text-editor__body contentful-rich-text>h3 {
+  font-size: 22px;
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.4545454545
+}
+
+.rich-text-editor__body contentful-rich-text>h4 {
+  font-size: 18px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.3333333333
+}
+
+.rich-text-editor__body contentful-rich-text>h5 {
+  font-size: 18px;
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.3333333333
+}
+
+.rich-text-editor__body contentful-rich-text>h6 {
+  font-size: 22px;
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.4545454545;
+  padding-bottom: 31px;
+  position: relative
+}
+
+.rich-text-editor__body contentful-rich-text>h6:after {
+  background-color: #ff0028;
+  bottom: 0;
+  content: "";
+  height: 4px;
+  left: 0;
+  position: absolute;
+  width: 80px
+}
+
+.rich-text-editor__body contentful-rich-text>p {
+  color: #54565b;
+  font-size: 16px;
+  font-size: 1rem;
+  line-height: 2
+}
+
+.rich-text-editor__body contentful-rich-text>ol {
+  counter-reset: item;
+  list-style: none
+}
+
+.rich-text-editor__body contentful-rich-text>ol li {
+  counter-increment: item;
+  margin-bottom: 16px;
+  margin-left: -16px
+}
+
+.rich-text-editor__body contentful-rich-text>ol li:before {
+  content: counter(item);
+  display: inline-block;
+  font-weight: 600;
+  margin-right: 10px;
+  text-align: center
+}
+
+.rich-text-editor__body contentful-rich-text>ol li p {
+  display: inline-block;
+  margin: 0
+}
+
+.rich-text-editor__body contentful-rich-text .script-embed {
+  margin: 0 auto
+}
+
+.rich-text-editor__body contentful-rich-text .script-embed iframe {
+  margin: 40px 0;
+  max-width: 100%
+}
+
+.rich-text-editor__body contentful-rich-text .script-embed .fsBody {
+  background: none !important;
+  font-family: Poppins, sans-serif;
+  margin-bottom: 100px
+}
+
+@media(max-width:600px) {
+  .rich-text-editor__body contentful-rich-text .script-embed .fsBody .fsForm {
+    padding: 66px 0 0
+  }
+
+  .rich-text-editor__body contentful-rich-text .script-embed .fsBody .fsForm .fsRow .fsFieldHorizontal {
+    float: none;
+    width: 100%
+  }
+
+  .rich-text-editor__body contentful-rich-text .script-embed .fsBody .fsForm .fsRow .fsLabel {
+    width: 100%
+  }
+}
+
+.rich-text-editor__body contentful-rich-text .script-embed .fsBody .fsForm .fsLabel,
+.rich-text-editor__body contentful-rich-text .script-embed .fsBody .fsForm .fsSectionHeading {
+  color: #000
+}
+
+.rich-text-editor__body contentful-rich-text .script-embed .fsBody .fsForm .fsSectionHeading {
+  font-family: Poppins, sans-serif;
+  font-weight: 500
+}
+
+.rich-text-editor__body contentful-rich-text .script-embed .fsBody .fsForm .fsFieldHorizontal textarea {
+  cursor: auto;
+  min-height: 100px
+}
+
+.rich-text-editor__body contentful-rich-text .script-embed .fsBody .fsForm .fsSubmit .fsSubmitButton {
+  background: #ff0028 !important;
+  border-radius: 0 !important;
+  color: #fff;
+  font-family: Poppins, sans-serif;
+  font-weight: 500
+}
+
+.rich-text-editor__body contentful-rich-text .script-embed .fsBody .fsForm .fsSubmit .fsSubmitButton:hover {
+  background-color: #c80028 !important;
+  border-color: transparent !important
+}
+
+.rich-text-editor__body contentful-rich-text>hr {
+  background-color: #a8a8aa;
+  margin: 32px 0
+}
+
+.rich-text-editor__body contentful-rich-text>table {
+  text-align: left;
+  width: 100%
+}
+
+@media(min-width:1176px) {
+  .rich-text-editor__body contentful-rich-text {
+    grid-column: 6/-6
+  }
+
+  .rich-text-editor__body contentful-rich-text>h2 {
+    font-size: 52px;
+    font-size: 3.25rem;
+    font-weight: 600;
+    line-height: 1.2307692308
+  }
+
+  .rich-text-editor__body contentful-rich-text>h3 {
+    font-size: 42px;
+    font-size: 2.625rem;
+    font-weight: 600;
+    line-height: 1.3333333333
+  }
+
+  .rich-text-editor__body contentful-rich-text>h4 {
+    font-size: 32px;
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.25
+  }
+
+  .rich-text-editor__body contentful-rich-text>h5 {
+    font-size: 28px;
+    font-size: 1.75rem;
+    font-weight: 500;
+    line-height: 1.1428571429
+  }
+
+  .rich-text-editor__body contentful-rich-text>h6 {
+    font-size: 22px;
+    font-size: 1.375rem;
+    font-weight: 600;
+    line-height: 1.4545454545;
+    padding-bottom: 31px;
+    position: relative
+  }
+
+  .rich-text-editor__body contentful-rich-text>h6:after {
+    background-color: #ff0028;
+    bottom: 0;
+    content: "";
+    height: 4px;
+    left: 0;
+    position: absolute;
+    width: 80px
+  }
+}
+
+.rich-text-editor__body .layout-grid {
+  display: grid;
+  grid-template-columns: 32px repeat(5, calc(12.16216vw - 7.78378px) calc(5.40541vw - 3.45946px)) calc(12.16216vw - 7.78378px) 32px;
+  width: 100%
+}
+
+@media(min-width:768px) {
+  .rich-text-editor__body .layout-grid {
+    grid-template-columns: 60px repeat(7, calc(9.25926vw - 11.11111px) calc(3.7037vw - 4.44444px)) calc(9.25926vw - 11.11111px) 60px
+  }
+}
+
+@media(min-width:1176px) {
+  .rich-text-editor__body .layout-grid {
+    grid-template-columns: 82px repeat(11, calc(4.72441vw - 7.74803px) calc(3.93701vw - 6.45669px)) calc(4.72441vw - 7.74803px) 82px
+  }
+}
+
+@media(min-width:1440px) {
+  .rich-text-editor__body .layout-grid {
+    grid-template-columns: calc(50vw - 638px) repeat(11, 61.34615px 49.07692px) 61.34615px calc(50vw - 638px)
+  }
+}
+
+.league-table {
+  margin-bottom: 120px;
+  position: relative;
+  z-index: 0
+}
+
+.league-table__header {
+  margin-bottom: 16px
+}
+
+.league-table__timestamp {
+  color: #606060;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  font-size: .875rem;
+  line-height: 1.1428571429;
+  margin-top: 36px
+}
+
+.league-table__title {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 21px;
+  width: 100%
+}
+
+@media(min-width:1176px) {
+  .league-table__title {
+    margin-bottom: 42px
+  }
+}
+
+.league-table__title img {
+  height: 30px;
+  width: 30px
+}
+
+@media(min-width:1176px) {
+  .league-table__title img {
+    height: 48px;
+    margin-right: 24px;
+    width: 48px
+  }
+}
+
+.league-table__title h3 {
+  font-size: 26px;
+  font-size: 1.625rem;
+  font-weight: 600;
+  line-height: 1;
+  margin: 0;
+  padding-left: 12px;
+  position: relative
+}
+
+@media(min-width:1176px) {
+  .league-table__title h3 {
+    font-size: 40px;
+    font-size: 2.5rem;
+    line-height: 1.45;
+    padding-left: 0
+  }
+}
+
+.league-table__title h3:before {
+  border-left: 4px solid #ff0028;
+  content: "";
+  height: 20px;
+  left: 0;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%)
+}
+
+@media(min-width:1176px) {
+  .league-table__title h3:before {
+    height: 27px;
+    left: -20px
+  }
+}
+
+.league-table__view-more-btn {
+  display: none;
+  text-align: right
+}
+
+.league-table__view-more-btn a {
+  align-items: center;
+  color: #c80028;
+  display: flex;
+  font-size: 14px;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.7142857143;
+  margin-bottom: 24px;
+  margin-left: auto;
+  position: relative;
+  text-transform: uppercase;
+  width: -moz-fit-content;
+  width: fit-content
+}
+
+.league-table__view-more-btn a svg {
+  fill: #c80028;
+  color: #c80028;
+  height: 12px;
+  margin-left: 8px;
+  transition: all .1s ease;
+  width: 12px
+}
+
+.league-table .table {
+  position: relative
+}
+
+.league-table .table__sticky {
+  animation: slideInLeft .3s ease-in-out;
+  display: none;
+  left: 0;
+  padding-top: 33px;
+  position: absolute;
+  top: 0;
+  width: 175px;
+  z-index: 20
+}
+
+.league-table .table__sticky>div {
+  align-items: center;
+  display: flex;
+  height: 52px;
+  padding: 0;
+  position: relative;
+  z-index: 30
+}
+
+.league-table .table__sticky>div:last-of-type {
+  border-color: transparent
+}
+
+.league-table .table [data-number] {
+  padding-left: 36px;
+  position: relative
+}
+
+@media(min-width:1176px) {
+  .league-table .table [data-number] {
+    padding-left: 76px
+  }
+}
+
+.league-table .table [data-number]:before {
+  color: #000;
+  content: attr(data-number);
+  font-family: Poppins, sans-serif;
+  font-size: 12px;
+  font-size: .75rem;
+  font-weight: 600;
+  left: 12px;
+  line-height: 1.3333333333;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%)
+}
+
+@media(min-width:1176px) {
+  .league-table .table [data-number]:before {
+    font-size: 16px;
+    font-size: 1rem;
+    left: 32px;
+    line-height: 1
+  }
+}
+
+.league-table .table [data-number].down:after,
+.league-table .table [data-number].up:after {
+  bottom: 17px;
+  color: #24a225;
+  content: "▲";
+  font-size: 8px;
+  left: 25px;
+  position: absolute
+}
+
+@media(min-width:1176px) {
+
+  .league-table .table [data-number].down:after,
+  .league-table .table [data-number].up:after {
+    bottom: 29px;
+    left: 58px
+  }
+}
+
+.league-table .table [data-number].down:after {
+  color: #ff0028;
+  content: "▼"
+}
+
+.league-table .table table {
+  border-collapse: collapse;
+  transition: all .3s ease;
+  width: 100%
+}
+
+.league-table .table table td,
+.league-table .table table th {
+  color: #a8a8aa;
+  text-align: left
+}
+
+.league-table .table table td:nth-child(10),
+.league-table .table table td:nth-child(3),
+.league-table .table table td:nth-child(4),
+.league-table .table table td:nth-child(5),
+.league-table .table table td:nth-child(6),
+.league-table .table table td:nth-child(7),
+.league-table .table table th:nth-child(10),
+.league-table .table table th:nth-child(3),
+.league-table .table table th:nth-child(4),
+.league-table .table table th:nth-child(5),
+.league-table .table table th:nth-child(6),
+.league-table .table table th:nth-child(7) {
+  display: none
+}
+
+.league-table .table table th {
+  color: #ffffff;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.7142857143;
+  text-transform: uppercase
+}
+
+@media(min-width:1176px) {
+  .league-table .table table th {
+    font-size: 16px;
+    font-size: 1rem;
+    line-height: 1.5
+  }
+}
+
+.league-table .table table td {
+  background-color: #ffe81e;
+  border-bottom: 1px solid rgba(0, 0, 0, .1);
+  color: #54565b;
+  font-family: Poppins, sans-serif;
+  font-size: 12px;
+  font-size: .75rem;
+  font-weight: 500;
+  height: 52px;
+  line-height: 1.3333333333
+}
+
+@media(min-width:1176px) {
+  .league-table .table table td {
+    font-size: 16px;
+    font-size: 1rem;
+    height: 72px;
+    line-height: 1
+  }
+}
+
+.league-table .table table tr {
+  border-bottom: 4px solid #04a20f
+}
+
+.league-table .table table tr:last-of-type td {
+  border: none
+}
+
+.league-table .table table tr.featured-team {
+  color: #c80028
+}
+
+.league-table .table table tr.featured-team td:first-of-type {
+  position: relative
+}
+
+.league-table .table table tr.featured-team td:first-of-type:after {
+  background-color: #ff0026;
+  content: "";
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 3px
+}
+
+.league-table .table table tr.featured-team .team-name,
+.league-table .table table tr.featured-team [data-number]:before,
+.league-table .table table tr.featured-team td {
+  color: #ff0000;
+  background-color: #acff7f;
+
+}
+
+.league-table .table table th:first-child,
+.league-table .table table tr td:first-child {
+  text-align: left
+}
+
+.league-table .table table tr td:last-child,
+.league-table .table table tr th:last-child {
+  width: 90px
+}
+
+@media(min-width:1176px) {
+
+  .league-table .table table tr td:last-child,
+  .league-table .table table tr th:last-child {
+    width: 135px
+  }
+}
+
+.league-table .team-name {
+  align-items: center;
+  color: #000;
+  display: inline-block;
+  display: flex;
+  font-family: Poppins, sans-serif;
+  font-size: 12px;
+  font-size: .75rem;
+  font-weight: 500;
+  line-height: 1.5;
+  position: relative
+}
+
+.league-table .team-name__text--short {
+  display: block
+}
+
+@media(min-width:768px) {
+  .league-table .team-name__text--short {
+    display: none
+  }
+}
+
+.league-table .team-name__text--long {
+  display: none
+}
+
+@media(min-width:768px) {
+  .league-table .team-name__text--long {
+    display: block
+  }
+}
+
+@media(min-width:1176px) {
+  .league-table .team-name {
+    font-size: 16px;
+    font-size: 1rem;
+    line-height: 1.5
+  }
+}
+
+.league-table .team-name img {
+  height: auto;
+  margin-right: 14px;
+  width: 24px
+}
+
+@media(min-width:1176px) {
+  .league-table .team-name img {
+    margin-right: 24px;
+    width: 40px
+  }
+}
+
+.league-table--view-more {
+  overflow: hidden
+}
+
+.league-table--view-more .league-table__view-more-btn a svg {
+  transform: rotate(-45deg)
+}
+
+.league-table--view-more .table {
+  width: 100%
+}
+
+.league-table--view-more .table__inner {
+  -webkit-overflow-scrolling: touch;
+  -ms-overflow-style: none;
+  overflow-x: scroll;
+  overflow-y: visible;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  white-space: nowrap
+}
+
+.league-table--view-more .table__inner::-webkit-scrollbar {
+  display: none
+}
+
+.league-table--view-more .table table {
+  display: block;
+  margin: 0 auto;
+  max-width: -moz-fit-content;
+  max-width: fit-content;
+  overflow-x: auto;
+  white-space: nowrap
+}
+
+.league-table--view-more .table table td,
+.league-table--view-more .table table th {
+  min-width: 43px
+}
+
+.league-table--view-more .table table td:nth-child(10),
+.league-table--view-more .table table td:nth-child(3),
+.league-table--view-more .table table td:nth-child(4),
+.league-table--view-more .table table td:nth-child(5),
+.league-table--view-more .table table td:nth-child(6),
+.league-table--view-more .table table td:nth-child(7),
+.league-table--view-more .table table th:nth-child(10),
+.league-table--view-more .table table th:nth-child(3),
+.league-table--view-more .table table th:nth-child(4),
+.league-table--view-more .table table th:nth-child(5),
+.league-table--view-more .table table th:nth-child(6),
+.league-table--view-more .table table th:nth-child(7) {
+  display: table-cell !important
+}
+
+.league-table--view-more .table table .team-name {
+  margin-right: 30px
+}
+
+@media(min-width:1176px) {
+  .league-table--full {
+    justify-content: center
+  }
+}
+
+.league-table--full .league-table__view-more-btn {
+  display: block
+}
+
+@media(min-width:1176px) {
+  .league-table--full .league-table__view-more-btn {
+    display: none
+  }
+
+  .league-table--full .table table td:nth-child(10),
+  .league-table--full .table table td:nth-child(3),
+  .league-table--full .table table td:nth-child(4),
+  .league-table--full .table table td:nth-child(5),
+  .league-table--full .table table td:nth-child(6),
+  .league-table--full .table table td:nth-child(7),
+  .league-table--full .table table th:nth-child(10),
+  .league-table--full .table table th:nth-child(3),
+  .league-table--full .table table th:nth-child(4),
+  .league-table--full .table table th:nth-child(5),
+  .league-table--full .table table th:nth-child(6),
+  .league-table--full .table table th:nth-child(7) {
+    display: table-cell
+  }
+
+  .league-table--full .table table td:nth-child(5),
+  .league-table--full .table table td:nth-child(8),
+  .league-table--full .table table th:nth-child(5),
+  .league-table--full .table table th:nth-child(8) {
+    text-align: left;
+    width: 150px
+  }
+
+  .league-table--full .table table th {
+    position: relative
+  }
+}
+
+.league-table--no-form .table table tr td:last-child,
+.league-table--no-form .table table tr th:last-child {
+  width: auto
+}
+
+.league-table--mobile .league-table__view-more-btn {
+  display: block
+}
+
+.league-table--mobile .team-name {
+  font-size: 12px;
+  font-size: .75rem;
+  line-height: 1.5
+}
+
+.league-table--mobile .team-name img {
+  width: 24px
+}
+
+.league-table--mobile .table table td {
+  font-size: 12px;
+  font-size: .75rem;
+  height: 52px;
+  line-height: 1.3333333333
+}
+
+.league-table--mobile .table table th {
+  color: #a8a8aa;
+  font-size: .5rem;
+  font-size: 8px;
+  line-height: 2
+}
+
+.league-table--mobile .table table [data-number]:before {
+  font-size: 12px;
+  font-size: .75rem;
+  line-height: 1.6666666667
+}
+
+.league-table--mobile .table table [data-number].down:after,
+.league-table--mobile .table table [data-number].up:after {
+  bottom: 6px;
+  left: 11px
+}
+
+.league-table--premier-league .table tr:nth-child(17),
+.league-table--premier-league .table tr:nth-child(4),
+.league-table--premier-league .table tr:nth-child(5) {
+  border-bottom: 48px solid #000;
+  position: relative
+}
+
+.league-table--premier-league .table tr:nth-child(17) .team-name,
+.league-table--premier-league .table tr:nth-child(4) .team-name,
+.league-table--premier-league .table tr:nth-child(5) .team-name {
+  height: 46px
+}
+
+@media(min-width:1176px) {
+
+  .league-table--premier-league .table tr:nth-child(17) .team-name,
+  .league-table--premier-league .table tr:nth-child(4) .team-name,
+  .league-table--premier-league .table tr:nth-child(5) .team-name {
+    height: 66px
+  }
+}
+
+.league-table--premier-league .table tr:nth-child(17) .team-name:before,
+.league-table--premier-league .table tr:nth-child(4) .team-name:before,
+.league-table--premier-league .table tr:nth-child(5) .team-name:before {
+  background-color: #a8a8aa;
+  content: "";
+  height: 2px;
+  left: -36px;
+  max-width: 1276px;
+  position: absolute;
+  top: 73px;
+  width: calc(100vw - 64px)
+}
+
+@media(min-width:768px) {
+
+  .league-table--premier-league .table tr:nth-child(17) .team-name:before,
+  .league-table--premier-league .table tr:nth-child(4) .team-name:before,
+  .league-table--premier-league .table tr:nth-child(5) .team-name:before {
+    width: calc(100vw - 120px)
+  }
+}
+
+@media(min-width:1176px) {
+
+  .league-table--premier-league .table tr:nth-child(17) .team-name:before,
+  .league-table--premier-league .table tr:nth-child(4) .team-name:before,
+  .league-table--premier-league .table tr:nth-child(5) .team-name:before {
+    left: -76px;
+    top: 91px;
+    width: calc(100vw - 164px)
+  }
+}
+
+@media(min-width:1440px) {
+
+  .league-table--premier-league .table tr:nth-child(17) .team-name:before,
+  .league-table--premier-league .table tr:nth-child(4) .team-name:before,
+  .league-table--premier-league .table tr:nth-child(5) .team-name:before {
+    width: 1260px
+  }
+}
+
+.league-table--premier-league .table tr:nth-child(17):after,
+.league-table--premier-league .table tr:nth-child(4):after,
+.league-table--premier-league .table tr:nth-child(5):after {
+  background-color: #000;
+  color: hsla(0, 0%, 100%, .7);
+  content: "▲ Champions League";
+  font-size: 12px;
+  font-size: .75rem;
+  height: 14px;
+  left: 0;
+  line-height: 1.5;
+  padding-right: 8px;
+  position: absolute;
+  text-transform: uppercase;
+  top: 68px
+}
+
+@media(min-width:1176px) {
+
+  .league-table--premier-league .table tr:nth-child(17):after,
+  .league-table--premier-league .table tr:nth-child(4):after,
+  .league-table--premier-league .table tr:nth-child(5):after {
+    left: 56px;
+    padding-left: 8px;
+    top: 86px
+  }
+}
+
+.league-table--premier-league .table tr:nth-child(5):after {
+  content: "▲ Europa League";
+  top: 89px
+}
+
+@media(min-width:1176px) {
+  .league-table--premier-league .table tr:nth-child(5):after {
+    top: 107px
+  }
+}
+
+.league-table--premier-league .table tr:nth-child(17):after {
+  content: "▼ Relegation Zone"
+}
+
+.league-table--premier-league .table tr:nth-child(18) .team-name,
+.league-table--premier-league .table tr:nth-child(5) .team-name,
+.league-table--premier-league .table tr:nth-child(6) .team-name {
+  height: 46px
+}
+
+@media(min-width:1176px) {
+
+  .league-table--premier-league .table tr:nth-child(18) .team-name,
+  .league-table--premier-league .table tr:nth-child(5) .team-name,
+  .league-table--premier-league .table tr:nth-child(6) .team-name {
+    height: 66px
+  }
+}
+
+.match-form {
+  background-color: #fff;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  display: inline-block;
+  height: 18px;
+  margin-right: 12px;
+  width: 18px
+}
+
+@media(min-width:1176px) {
+  .match-form {
+    margin-right: 5px
+  }
+}
+
+.match-form--w {
+  background-color: #00d128;
+  border-color: #00d128;
+  position: relative
+}
+
+.match-form--w:after {
+  background: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAiIGhlaWdodD0iOCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNOC42MjguMTc3YS40MzguNDM4IDAgMCAxIC42MTItLjAyTDkuODYuNzNjLjE3Ni4xNi4xODYuNDMzLjAyNS42MDVsLTYuMDMgNi40NjZhLjM4NC4zODQgMCAwIDEtLjU4LS4wMUwuMTEgNC4yMjNhLjQ0NC40NDQgMCAwIDEgLjAzLS42MTZsLjYyLS41NzRhLjQyMy40MjMgMCAwIDEgLjYwNC4wM2wyLjAwNyAyLjI1YS4yNi4yNiAwIDAgMCAuMzg5LjAwNkw4LjYyOC4xNzdaIiBmaWxsPSIjRkZGIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4=) no-repeat 50%;
+  background-size: 10px;
+  content: "";
+  height: 10px;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px
+}
+
+.match-form--d {
+  background-color: #a8a8aa;
+  border-color: #a8a8aa;
+  position: relative
+}
+
+.match-form--d:after {
+  background: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAiIGhlaWdodD0iMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNOS4zMiAxLjUyMVYuNDc3YS40LjQgMCAwIDAtLjQtLjRIMS4wOGEuNC40IDAgMCAwLS40LjR2MS4wNDRhLjQuNCAwIDAgMCAuNC40MDFoNy44NWMuMjExIDAgLjM5LS4xNzkuMzktLjRaIiBmaWxsPSIjRkZGIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4=) no-repeat 50%;
+  background-size: 10px;
+  content: "";
+  height: 10px;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px
+}
+
+.match-form--l {
+  background-color: #ff0028;
+  border-color: #ff0028;
+  position: relative
+}
+
+.match-form--l:after {
+  background: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOCIgaGVpZ2h0PSI4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0uMTgzLjE4M2EuNjIzLjYyMyAwIDAgMSAuODggMEw0IDMuMTE5IDYuOTM3LjE4M2EuNjIzLjYyMyAwIDEgMSAuODguODhMNC44ODEgNGwyLjkzNiAyLjkzN2EuNjIzLjYyMyAwIDEgMS0uODguODhMNCA0Ljg4MSAxLjA2MyA3LjgxN2EuNjIzLjYyMyAwIDEgMS0uODgtLjg4TDMuMTE5IDQgLjE4MyAxLjA2M2EuNjIzLjYyMyAwIDAgMSAwLS44OFoiIGZpbGw9IiNGRkYiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjwvc3ZnPg==) no-repeat 50%;
+  background-size: 8px;
+  content: "";
+  height: 8px;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px
+}
+
+.form-legend {
+  -moz-column-gap: 24px;
+  column-gap: 24px;
+  display: flex;
+  margin-top: 16px
+}
+
+@media(min-width:1176px) {
+  .form-legend {
+    justify-content: flex-end;
+    margin-top: 32px
+  }
+}
+
+.form-legend__item {
+  align-items: center;
+  -moz-column-gap: 4px;
+  column-gap: 4px;
+  display: flex
+}
+
+@media(min-width:1176px) {
+  .form-legend__item {
+    -moz-column-gap: 11px;
+    column-gap: 11px
+  }
+}
+
+.form-legend__item p {
+  font-size: 14px;
+  font-size: .875rem;
+  line-height: 1.4285714286;
+  margin: 0
+}
+
+.league-table--match-center .league-table__title {
+  margin-bottom: 24px
+}
+
+.league-table--match-center .league-table__title h3 {
+  color: #c80028;
+  font-size: 24px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  height: 32px;
+  line-height: 1.3333333333;
+  width: 189px
+}
+
+.league-table--match-center .league-table__title h3:before {
+  display: none
+}
+
+.league-table--match-center .table tbody tr {
+  border-bottom: 2px solid #00a10e !important;
+  border-top: none
+}
+
+.league-table--match-center .table thead tr {
+  border-bottom: none !important
+}
+
+.league-table--match-center .team-name {
+  height: 46px !important
+}
+
+.league-table--match-center .team-name:before {
+  display: none
+}

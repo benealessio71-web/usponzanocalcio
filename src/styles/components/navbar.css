@@ -1,0 +1,110 @@
+.site-header__main-nav>li {
+    list-style: none;
+}
+
+.site-header__nav {
+    display: flex;
+    height: 58px;
+    position: relative;
+    z-index: 50;
+}
+
+@media (min-width: 1176px) {
+    .site-header__nav {
+        height: 96px;
+        margin-top: -1px;
+    }
+}
+
+.site-header__logo {
+    align-self: center;
+    display: flex;
+    flex-grow: 1;
+    height: 40px;
+    justify-content: left;
+    margin-left: 32px;
+    position: relative;
+    width: 40px;
+    z-index: 50;
+}
+
+@media (min-width: 768px) {
+    .site-header__logo {
+        margin-left: 60px;
+    }
+}
+
+@media (min-width: 1176px) {
+    .site-header__logo {
+        height: 75px;
+        margin-left: 82px;
+        width: 75px;
+    }
+}
+
+.site-header__main-nav {
+    display: none;
+    margin-left: auto;
+    margin-right: 36px;
+    margin-top: 0;
+    padding: 0;
+}
+
+@media (min-width: 1176px) {
+    .site-header__main-nav {
+        display: flex;
+        margin-left: 40px;
+        margin-right: unset;
+    }
+}
+
+@media (min-width: 1176px) {
+    .site-navigation__item {
+        color: #00a10e;
+    }
+}
+
+@media (min-width: 1176px) {
+    .site-navigation__item::after {
+        background-color: #00a10e;
+        content: "";
+        display: block;
+        height: 1px;
+        position: relative;
+        top: -24px;
+        width: 100%;
+    }
+}
+
+.site-header__main-nav>li>a {
+    align-items: center;
+    color: #000;
+    display: flex;
+    font-family: Poppins, sans-serif;
+    font-size: 24px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    height: 116px;
+    justify-content: center;
+    line-height: 2;
+    padding: 0 22px 5px;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+}
+
+@media (min-width: 1176px) {
+    .site-header__main-nav>li>a {
+        color: #54565b;
+        font-size: 14px;
+        font-size: .875rem;
+        line-height: 1.4285714286;
+        padding-bottom: 0;
+        white-space: nowrap;
+    }
+}
+
+.site-header__main-nav>li {
+    height: 100%;
+    list-style: none;
+    margin-top: 0;
+}

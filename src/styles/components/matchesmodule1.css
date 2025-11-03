@@ -1,0 +1,407 @@
+.button__label {
+    font-size: 14px;
+    font-size: .875rem;
+    line-height: 1.2857142857;
+}
+
+.fixture-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+    overflow: hidden;
+    padding: 0 16px 20px;
+    position: relative;
+}
+
+.fixture-card--prematch {
+    border-left: 5px solid #ffe600;
+}
+
+@media (min-width: 1176px) {
+    .fixture-card {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0 32px 28px;
+    }
+}
+
+.fixture-card__header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.fixture-card__header__crest {
+    margin-top: 28px;
+}
+
+@media (min-width: 1176px) {
+    .fixture-card__header__crest {
+        border-right: 1px solid #dad9d7;
+        margin-bottom: 29px;
+        padding-right: 32px;
+    }
+}
+
+.fixture-card__header__crest img {
+    height: 68px;
+    object-fit: contain;
+    width: 68px;
+}
+
+@media (min-width: 1176px) {
+    .fixture-card__header__crest img {
+        height: 96px;
+        width: 96px;
+    }
+}
+
+@media (min-width: 1176px) {
+    .fixture-card__header__icon {
+        position: absolute;
+        right: 48px;
+        top: 0;
+    }
+}
+
+.fixture-card__header__icon svg {
+    height: 84px;
+    width: 26px;
+    fill: #019e0f;
+}
+
+.fixture-card__details {
+    margin-top: 21px;
+}
+
+@media (min-width: 1176px) {
+    .fixture-card__details {
+        border-right: 1px solid #dad9d7;
+        display: flex;
+        flex-direction: row;
+        flex-grow: 1;
+        justify-content: space-between;
+        margin: 29px 72px 19px 47px;
+        max-width: calc(100% - 248px);
+        position: relative;
+    }
+}
+
+.fixture-card__details__top-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.fixture-card__details__time::after {
+    content: "/";
+    font-weight: 400;
+    margin: 0 3px;
+}
+
+.fixture-card__details__time {
+    font-size: 14px;
+    font-size: .875rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.fixture-card__details__date {
+    font-size: 14px;
+    font-size: .875rem;
+    font-weight: 500;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.fixture-card__details__aggregate {
+    color: #54565b;
+    display: flex;
+    font-size: 14px;
+    font-size: .875rem;
+    line-height: 1.4285714286;
+    text-transform: uppercase;
+}
+
+.fixture-card__details__teams {
+    margin-top: 10px;
+}
+
+@media (min-width: 1176px) {
+    .fixture-card__details__teams {
+        margin-top: 0;
+    }
+}
+
+@media (min-width: 1176px) {
+    .fixture-card__details__aggregate {
+        position: absolute;
+        right: 22px;
+    }
+}
+
+.fixture-card__details__teams__title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fixture-card__details__teams h4 {
+    font-size: 24px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+@media (min-width: 1176px) {
+    .fixture-card__details__teams h4 {
+        font-size: 36px;
+        font-size: 2.25rem;
+        line-height: 1;
+    }
+}
+
+.fixture-card__details__teams__score {
+    min-width: 22px;
+    padding-right: 8px;
+    color: #fb2626
+}
+
+@media(min-width:1176px) {
+    .fixture-card__details__teams__score {
+        min-width: 36px;
+        padding-right: 12px
+    }
+}
+
+.fixture-card__details__info__competition {
+    color: #54565b;
+    font-size: 12px;
+    font-size: .75rem;
+    line-height: 1;
+    text-transform: uppercase
+}
+
+@media(min-width:1176px) {
+    .fixture-card__details__info__competition {
+        margin: 0;
+        padding: 0
+    }
+}
+
+.fixture-card__details__info__broadcaster {
+    border-bottom: 1px solid #dad9d7;
+    border-top: 1px solid #dad9d7;
+    margin: 16px 0
+}
+
+@media(min-width:1176px) {
+    .fixture-card__details__info__broadcaster {
+        border: none;
+        margin: 0
+    }
+
+    .fixture-card__details__info__broadcaster .responsive-image__preload-ref {
+        display: flex
+    }
+}
+
+.fixture-card__details__info__broadcaster img {
+    max-width: 100px;
+    object-fit: contain;
+    padding: 16px 0
+}
+
+@media(min-width:1176px) {
+    .fixture-card__details__info__broadcaster img {
+        max-height: 16px;
+        padding: 0
+    }
+}
+
+.fixture-card--abandoned .fixture-card__details__date,
+.fixture-card--abandoned .fixture-card__details__time,
+.fixture-card--cancelled .fixture-card__details__date,
+.fixture-card--cancelled .fixture-card__details__time,
+.fixture-card--postponed .fixture-card__details__date,
+.fixture-card--postponed .fixture-card__details__time {
+    color: rgba(0, 0, 0, .4);
+    position: relative
+}
+
+.fixture-card--abandoned .fixture-card__details__date:before,
+.fixture-card--abandoned .fixture-card__details__time:before,
+.fixture-card--cancelled .fixture-card__details__date:before,
+.fixture-card--cancelled .fixture-card__details__time:before,
+.fixture-card--postponed .fixture-card__details__date:before,
+.fixture-card--postponed .fixture-card__details__time:before {
+    background-color: #ff0028;
+    content: "";
+    height: 2px;
+    left: 0;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%
+}
+
+.fixture-card--has-highlights .fixture-card__ctas {
+    border: none
+}
+
+.fixture-card__details__teams--away .fixture-card__details__teams__title:last-of-type h4,
+.fixture-card__details__teams--home .fixture-card__details__teams__title:first-of-type h4 {
+    color: #ffb300;
+    font-weight: bold;
+    text-transform: uppercase;
+    /* Giallo */
+
+    /* Contorno nero (Chrome/Safari/Edge) */
+    -webkit-text-stroke: 0.5px #000;
+
+    /* Fallback per Firefox e altri: text-shadow multiplo per contorno */
+    text-shadow:
+        -0.5px -0.5px 0 #000,
+        0.5px -0.5px 0 #000,
+        -0.5px 0.5px 0 #000,
+        0.5px 0.5px 0 #000;
+}
+
+.fixture-card__details__venue {
+    color: #54565b;
+    font-size: 18px;
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.7777777778;
+    margin: 11px 0 0;
+    padding: 0;
+}
+
+@media (min-width: 1176px) {
+    .fixture-card__ctas {
+        border-top: 1px solid #dad9d7;
+        -moz-column-gap: 24px;
+        column-gap: 24px;
+        display: flex;
+        justify-content: space-between;
+        padding-top: 20px;
+        width: 100%;
+    }
+}
+
+.fixture-card__ctas a {
+    margin-bottom: 8px;
+}
+
+@media (min-width: 1176px) {
+
+    .fixture-card__ctas__left,
+    .fixture-card__ctas__left .button {
+        margin-right: 24px;
+    }
+}
+
+@media (min-width: 1176px) {
+    .fixture-card__ctas a {
+        margin-bottom: 0;
+        min-width: 264px;
+    }
+}
+
+@media (min-width: 1176px) {
+    .fixture-card__ctas__right {
+        -moz-column-gap: 24px;
+        column-gap: 24px;
+        display: flex;
+    }
+}
+
+.fixture-card__details__time,
+.fixture-card__details__date {
+    color: #222;
+    font-weight: 500;
+}
+
+.fixture-card__details__teams__title h4 {
+    color: #019e0f;
+    font-weight: bold;
+    text-transform: uppercase;
+    /* Giallo */
+
+    /* Contorno nero (Chrome/Safari/Edge) */
+    -webkit-text-stroke: 0.5px #000;
+
+    /* Fallback per Firefox e altri: text-shadow multiplo per contorno */
+    text-shadow:
+        -0.5px -0.5px 0 #000,
+        0.5px -0.5px 0 #000,
+        -0.5px 0.5px 0 #000,
+        0.5px 0.5px 0 #000;
+}
+
+.fixture-card__details__venue {
+    color: #6c757d;
+    font-style: italic;
+}
+
+.fixture-card__details__competition {
+    color: #000;
+    font-weight: bold;
+}
+
+.button--outline-dark {
+    border: 2px solid #019e0f;
+    color: #019e0f;
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.button--outline-dark:hover {
+    background-color: #019e0f;
+    color: white;
+}
+
+.button--red-black {
+    background-color: #ffe600;
+    color: #000;
+    border: none;
+}
+
+.button--red-black:hover {
+    background-color: #e6cc00;
+}
+
+.button--black {
+    background-color: #000;
+    color: #fff;
+}
+
+.button--black:hover {
+    background-color: #222;
+}
+
+@media (min-width: 768px) {
+    .matches-module__tabs {
+        margin-top: -32px;
+    }
+}
+
+
+
+@media (min-width: 768px) {
+    .tabs__buttons-container {
+        border-radius: 32px;
+        height: 64px;
+    }
+}
+
+
+
+@media (min-width: 1176px) {
+    .fixture-card__details__teams h4 {
+        font-size: 36px;
+        font-size: 2.25rem;
+        line-height: 1;
+    }
+}

@@ -1,0 +1,32 @@
+.homepage-carousel__slide-details {
+  padding: 20px;
+}
+
+.homepage-slide__details__category .category-link a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.homepage-slide__details__title a {
+  color: #333;
+  text-decoration: none;
+}
+
+.homepage-carousel__dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.homepage-carousel__dots__dot {
+  margin: 0 5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.homepage-carousel__dots__dot--active {
+  background-color: #33ff00;
+}

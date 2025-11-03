@@ -1,0 +1,38 @@
+# Node modules
+node_modules/
+
+# Vite build output
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS-specific
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Local environment files
+.env
+.env.*.local
+
+# Coverage reports
+coverage/
+
+# Cache
+.cache/
+vite.cache/

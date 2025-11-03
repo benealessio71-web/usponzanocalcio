@@ -1,0 +1,14 @@
+/* Container centrale */
+.container {
+    width: min(var(--container-max), 92vw);
+    margin-inline: auto;
+}
+
+/* Mega menu offset (homepage vs innerpage) */
+.layout-wrapper.homepage .site-navigation__mega-menu {
+    top: calc(var(--header-height) + var(--next-banner-height));
+}
+
+.layout-wrapper.innerpage .site-navigation__mega-menu {
+    top: var(--header-height);
+}

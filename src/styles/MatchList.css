@@ -1,0 +1,129 @@
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    /* Sfondo neutro */
+    margin: 0;
+    padding: 0;
+}
+
+/* Titoli */
+h1,
+h2 {
+    color: #FFD700;
+    /* Giallo brillante */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Contenitore principale */
+.match-list-container {
+    margin: 20px auto;
+    max-width: 900px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+}
+
+/* Tabella delle partite */
+.match-list-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.match-list-table th,
+.match-list-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.match-list-table th {
+    background-color: #008000;
+    /* Verde brillante */
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.match-list-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.match-list-table tr:hover {
+    background-color: #d1ffd1;
+    /* Verde chiaro per hover */
+}
+
+.match-list-table td {
+    color: #333333;
+}
+
+/* Input per punteggi */
+.match-list-table input {
+    width: 50px;
+    padding: 5px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Pulsanti */
+button {
+    margin: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* Pulsante principale */
+button:not(:last-of-type) {
+    background-color: #FFD700;
+    /* Giallo */
+    color: #333333;
+    /* Testo scuro */
+}
+
+button:not(:last-of-type):hover {
+    background-color: #e5c200;
+    /* Giallo più scuro */
+}
+
+/* Pulsante per tornare alla dashboard */
+button:last-of-type {
+    background-color: #008000;
+    /* Verde */
+    color: white;
+}
+
+button:last-of-type:hover {
+    background-color: #006400;
+    /* Verde più scuro */
+}
+
+/* Messaggi di errore */
+.error {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Formati input */
+input[type="date"],
+input[type="number"] {
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 10px 0;
+}

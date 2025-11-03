@@ -1,0 +1,19 @@
+/* theme-homepage.css */
+
+.theme-homepage {
+    background-color: #111;
+    /* come l'esempio */
+    color: #fff;
+    min-height: var(--app-height);
+}
+
+.theme-homepage.has-next-fixture {
+    background-image: url('/assets/bg-next-match.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/*.theme-homepage.win {
+    border-top: 6px solid #4CAF50;
+    /* verde vittoria 
+}*/
