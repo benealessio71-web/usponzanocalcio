@@ -10,7 +10,7 @@ import "../styles/components/video-card.css";
 // Dati delle slide (potrebbero essere recuperati da un'API)
 const slides = [
   {
-    image: "./src/immagini/immagini_prova/24385032875115A9006.jpg",
+    image: "/public/media/images/article_news/24385032875115A9006.jpg",
     alt: "24385032875115A9006",
     category: "Men's Team",
     title: "Press Conference (part two): Martin looks to Coventry",

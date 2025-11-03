@@ -12,23 +12,23 @@ const projectRoot = path.resolve(process.cwd(), "..");
 const staticPaths = [
   {
     route: "/loghi",
-    dir: path.join(projectRoot, "src/db_site/immagini/loghi squadre"),
+    dir: path.join(projectRoot, "public/media/images/loghi_squadre"),
   },
   {
     route: "/images/stadiums",
-    dir: path.join(projectRoot, "src/db_site/immagini/campi_da_gioco"),
+    dir: path.join(projectRoot, "public/media/images/campi_da_gioco"),
   },
   {
     route: "/competitions_logo",
-    dir: path.join(projectRoot, "src/db_site/immagini/competitions_logo"),
+    dir: path.join(projectRoot, "public/media/images/competitions_logo"),
   },
   {
     route: "/flags",
-    dir: path.join(projectRoot, "src/immagini/flags"),
+    dir: path.join(projectRoot, "public/media/images/flags"),
   },
   {
     route: "/players",
-    dir: path.join(projectRoot, "src/immagini/profili_giocatori"),
+    dir: path.join(projectRoot, "public/media/images/profili_giocatori"),
   },
 ];
 

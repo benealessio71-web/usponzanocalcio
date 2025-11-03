@@ -7,6 +7,8 @@ import MatchHeader from "../MatchHeader";
 import MatchBuildUp from "../MatchBuildUp";
 import MatchCentreAside from "../MatchCentreAside";
 import MatchReport from "../MatchReport";
+import "../../styles/components/match-centre-module.css";
+import "../../styles/components/match-header.css";
 
 const MatchResultPage = () => {
   const { matchId } = useParams();
@@ -83,92 +85,90 @@ const MatchResultPage = () => {
       isHomePage={false}
     >
       {/* Sezione match-centre */}
-      <main role="main" className="pb-3 match-centre">
-        <div data-habitat="C1">
-          <article className="match-centre-module match-centre-module--postmatch match-report">
-            <div className="match-centre-module__body">
-              <div className="match-centre-module__inner">
-                <MatchCentreModuleHeadResult
-                  matchData={matchData}
-                  activeTab={activeTab}
-                  setActiveTab={setActiveTab}
-                />
-                {matchData?.id && (
-                  <MatchHeader match_id={matchData.id} matchData={matchData} />
-                )}
-
-                {/* 🔹 MatchBuildUp viene caricato SEMPRE, anche senza immagini */}
-                <MatchBuildUp
-                  title="La Partita"
-                  matchId={String(matchData.id)}
-                  competitionId={Number(matchData.competition_id)}
-                  seasonId={Number(matchData.season_id)}
-                  matchDate={matchData.match_date}
-                  homeTeamId={Number(matchData.home_team_id)}
-                  images={
-                    matchData.stadium_image_url
-                      ? {
-                          full: `http://localhost:3000/images/stadiums/${matchData.stadium_image_url}`,
-                        }
-                      : null
-                  }
-                  homeTeam={{
-                    name: matchData.home_team_name,
-                    id: Number(matchData.home_team_id),
-                    logo: `http://localhost:3000/loghi/${matchData.home_team_id}.png`,
-                    position: matchData.home_team_position,
-                    played: matchData.home_team_played,
-                    points: matchData.home_team_points,
-                    goalDifference: matchData.home_team_goal_difference,
-                    goalsFor: matchData.home_team_goals_for,
-                    lastFiveGames: matchData.home_team_last_five || [
-                      "-",
-                      "-",
-                      "-",
-                      "-",
-                      "-",
-                    ],
-                  }}
-                  awayTeam={{
-                    name: matchData.opponent_team_name,
-                    id: Number(matchData.opponent_team_id),
-                    logo: matchData.opponent_team_logo
-                      ? `http://localhost:3000/loghi/${matchData.opponent_team_logo}`
-                      : "http://localhost:3000/loghi/default-away-logo.png",
-                    position: matchData.away_team_position,
-                    played: matchData.away_team_played,
-                    points: matchData.away_team_points,
-                    goalDifference: matchData.away_team_goal_difference,
-                    goalsFor: matchData.away_team_goals_for,
-                    lastFiveGames: matchData.away_team_last_five || [
-                      "-",
-                      "-",
-                      "-",
-                      "-",
-                      "-",
-                    ],
-                  }}
-                />
-
-                <MatchReport
-                  title={reportData.title}
-                  author={reportData.author}
-                  summary={reportData.summary}
-                  body={reportData.body}
-                  images={reportData.images}
-                />
-              </div>
-              {/* Passa matchData a MatchCentreAside */}
-              <MatchCentreAside
-                homeLogo={matchData?.home_team_logo}
-                awayLogo={matchData?.away_team_logo}
+      <div data-habitat="C1">
+        <article className="match-centre-module match-centre-module--postmatch match-report">
+          <div className="match-centre-module__body">
+            <div className="match-centre-module__inner">
+              <MatchCentreModuleHeadResult
                 matchData={matchData}
                 activeTab={activeTab}
+                setActiveTab={setActiveTab}
+              />
+              {matchData?.id && (
+                <MatchHeader match_id={matchData.id} matchData={matchData} />
+              )}
+
+              {/* 🔹 MatchBuildUp viene caricato SEMPRE, anche senza immagini */}
+              <MatchBuildUp
+                title="La Partita"
+                matchId={String(matchData.id)}
+                competitionId={Number(matchData.competition_id)}
+                seasonId={Number(matchData.season_id)}
+                matchDate={matchData.match_date}
+                homeTeamId={Number(matchData.home_team_id)}
+                images={
+                  matchData.stadium_image_url
+                    ? {
+                        full: `http://localhost:3000/images/stadiums/${matchData.stadium_image_url}`,
+                      }
+                    : null
+                }
+                homeTeam={{
+                  name: matchData.home_team_name,
+                  id: Number(matchData.home_team_id),
+                  logo: `http://localhost:3000/loghi/${matchData.home_team_id}.png`,
+                  position: matchData.home_team_position,
+                  played: matchData.home_team_played,
+                  points: matchData.home_team_points,
+                  goalDifference: matchData.home_team_goal_difference,
+                  goalsFor: matchData.home_team_goals_for,
+                  lastFiveGames: matchData.home_team_last_five || [
+                    "-",
+                    "-",
+                    "-",
+                    "-",
+                    "-",
+                  ],
+                }}
+                awayTeam={{
+                  name: matchData.opponent_team_name,
+                  id: Number(matchData.opponent_team_id),
+                  logo: matchData.opponent_team_logo
+                    ? `http://localhost:3000/loghi/${matchData.opponent_team_logo}`
+                    : "http://localhost:3000/loghi/default-away-logo.png",
+                  position: matchData.away_team_position,
+                  played: matchData.away_team_played,
+                  points: matchData.away_team_points,
+                  goalDifference: matchData.away_team_goal_difference,
+                  goalsFor: matchData.away_team_goals_for,
+                  lastFiveGames: matchData.away_team_last_five || [
+                    "-",
+                    "-",
+                    "-",
+                    "-",
+                    "-",
+                  ],
+                }}
+              />
+
+              <MatchReport
+                title={reportData.title}
+                author={reportData.author}
+                summary={reportData.summary}
+                body={reportData.body}
+                images={reportData.images}
               />
             </div>
-          </article>
-        </div>
-      </main>
+            {/* Passa matchData a MatchCentreAside */}
+            <MatchCentreAside
+              homeLogo={matchData?.home_team_logo}
+              awayLogo={matchData?.away_team_logo}
+              matchData={matchData}
+              activeTab={activeTab}
+            />
+          </div>
+        </article>
+      </div>
     </Layout>
   );
 };

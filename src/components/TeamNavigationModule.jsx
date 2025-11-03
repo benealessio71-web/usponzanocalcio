@@ -6,25 +6,25 @@ import "../styles/components/team-navigation-module.css";
 const TeamNavigationModule = () => {
   const cardsData = [
     {
-      src: "src/immagini/profili_giocatori/ChatGPT Image 26 ott 2025, 01_07_10.png",
+      src: "/public/media/images/profili_giocatori/ChatGPT Image 26 ott 2025, 01_07_10.png",
       alt: "Prima Squadra",
       title: "Prima Squadra",
       id: "primasquadra",
     },
     {
-      src: "src/immagini/profili_giocatori/ChatGPT Image 26 ott 2025, 01_16_15.png",
+      src: "/public/media/images/profili_giocatori/ChatGPT Image 26 ott 2025, 01_16_15.png",
       alt: "Juniores U19",
       title: "Juniores U19",
       id: "juniores",
     },
     {
-      src: "src/immagini/profili_giocatori/ChatGPT Image 26 ott 2025, 01_18_34.png",
+      src: "/public/media/images/profili_giocatori/ChatGPT Image 26 ott 2025, 01_18_34.png",
       alt: "Allievi U17",
       title: "Allievi U17",
       id: "allievi",
     },
     {
-      src: "src/immagini/profili_giocatori/ChatGPT Image 26 ott 2025, 01_21_47.png",
+      src: "/public/media/images/profili_giocatori/ChatGPT Image 26 ott 2025, 01_21_47.png",
       alt: "Giovanissimi U15",
       title: "Giovanissimi U15",
       id: "giovanissimi",

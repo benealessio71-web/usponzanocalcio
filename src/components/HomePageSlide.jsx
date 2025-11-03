@@ -97,7 +97,7 @@ const HomePageSlide = () => {
     : [
         {
           story_id: "placeholder",
-          image_src: "/placeholder-hero.jpg",
+          image_src: "/media/images/placeholder-hero.jpg",
           image_alt: "Nessuna slide disponibile",
           _placeholder: true,
         },
